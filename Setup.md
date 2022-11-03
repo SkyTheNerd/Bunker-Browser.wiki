@@ -21,6 +21,26 @@ Let the file finish downloading, and you will have Bunker Browser on your device
 
 To open Bunker Browser, follow one of these guides specifically for your device by clicking on them.
 
-Chromebook (unfinished)
+[Chromebook](https://github.com/SkyTheNerd/Bunker-Browser/wiki/Setup/#launch-chromebook)
 
 Windows (unfinished)
+
+### Launch (Chromebook)
+To launch Bunker Browser, click the circle on the bottom left of your taskbar. It will bring up a small context menu with a search bar. 
+
+![image](https://user-images.githubusercontent.com/85582285/199813899-c0508782-a4d7-4901-b08e-75c6a829c426.png)
+
+Click the up arrow and then Files.
+
+![image](https://user-images.githubusercontent.com/85582285/199814324-00c067dc-f26e-407b-bf9e-4e35d739fadd.png)
+
+Click Recent (or Downloads and My files) and find Bunker-Browser-vXXX-XXX-X.
+
+Right click (or tap both fingers on a trackpad) and click Extract all.
+
+Find the unzipped folder for Bunker Browser and then open it and click "index.html"
+
+It will open Bunker Browser and you'll be done!
+
+All that's left to do is bookmark it (if you want) and explore!
+![image](https://user-images.githubusercontent.com/85582285/199816295-a51761db-ae39-40c5-b893-c7c07969b5b9.png)
