@@ -7,7 +7,7 @@ You will end up on a page that looks like this:
 
 Now you can download the nightly version (with new/beta features) or the stable version (polished but fewer features).
 
-Nightly Installation
+[Nightly Installation](https://github.com/SkyTheNerd/Bunker-Browser/wiki/Setup#nightly-installation)
 
 [Stable Installation](https://github.com/SkyTheNerd/Bunker-Browser/wiki/Setup#stable-installation)
 
@@ -23,6 +23,13 @@ You will then end up on this page.
 Click the file that says Bunker Browser and ends in a .zip.
 
 ![image](https://user-images.githubusercontent.com/85582285/199784265-e6245652-42b8-46f6-8664-ad3017967803.png)
+
+Let the file finish downloading, and you will have Bunker Browser on your device.
+
+### Nightly Installation
+Click the "Code" Button and then "Download ZIP"
+
+![image](https://user-images.githubusercontent.com/85582285/212933713-bdbbf269-3016-40a9-99d8-4d662d6650a4.png)
 
 Let the file finish downloading, and you will have Bunker Browser on your device.
 
