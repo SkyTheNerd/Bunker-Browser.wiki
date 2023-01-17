@@ -7,9 +7,9 @@ You will end up on a page that looks like this:
 
 Now you can download the nightly version (with new/beta features) or the stable version (polished but fewer features).
 
-[Nightly Installation](https://github.com/SkyTheNerd/Bunker-Browser/wiki/Setup#nightly-installation)
-
 [Stable Installation](https://github.com/SkyTheNerd/Bunker-Browser/wiki/Setup#stable-installation)
+
+[Nightly Installation](https://github.com/SkyTheNerd/Bunker-Browser/wiki/Setup#nightly-installation)
 
 ### Stable Installation
 Click the text that says releases or the latest release on the right sidebar.
