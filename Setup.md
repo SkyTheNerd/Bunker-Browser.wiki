@@ -48,7 +48,7 @@ Click the up arrow and then Files.
 
 ![image](https://user-images.githubusercontent.com/85582285/199814324-00c067dc-f26e-407b-bf9e-4e35d739fadd.png)
 
-Click Recent (or Downloads and My files) and find Bunker-Browser-vXXX-XXX-X.
+Click Recent (or Downloads in My files) and find the file with "Bunker-Browser" at the beginning of the file name.
 
 Right-click (or tap both fingers on a trackpad) and click Extract all.
 
