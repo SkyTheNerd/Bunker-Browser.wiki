@@ -5,6 +5,13 @@ You will end up on a page that looks like this:
 
 ![image](https://user-images.githubusercontent.com/85582285/199782776-ee68fe76-ee6c-46ad-8c08-034a1f22ec07.png)
 
+Now you can download the nightly version (with new/beta features) or the stable version (polished but fewer features).
+
+Nightly Installation
+
+Stable Installation
+
+### Stable Installation
 Click the text that says releases or the latest release on the right sidebar.
 
 ![image](https://user-images.githubusercontent.com/85582285/199783772-c86e5027-1f85-4491-9106-594a36608ef1.png)
@@ -36,11 +43,11 @@ Click the up arrow and then Files.
 
 Click Recent (or Downloads and My files) and find Bunker-Browser-vXXX-XXX-X.
 
-Right click (or tap both fingers on a trackpad) and click Extract all.
+Right-click (or tap both fingers on a trackpad) and click Extract all.
 
 Find the unzipped folder for Bunker Browser and then open it and click "index.html"
 
-It will open Bunker Browser and you'll be done!
+It will open Bunker Browser, and you'll be done!
 
 All that's left to do is bookmark it (if you want) and explore!
 ![image](https://user-images.githubusercontent.com/85582285/199816295-a51761db-ae39-40c5-b893-c7c07969b5b9.png)
